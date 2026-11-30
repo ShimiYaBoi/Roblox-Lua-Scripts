@@ -19,7 +19,7 @@ local RS = game:GetService("ReplicatedStorage")
 local Remotes = RS:FindFirstChild("Remotes")
 local env = getgenv()
 local debug = false
-local Airflow = loadstring(game:HttpGet("https://raw.githubusercontent.com/PookiePepelsss/Airflow-UI/refs/heads/main/Source.luau"))()
+local Airflow = loadstring(game:HttpGet("https://github.com/hassanxzayn-lua/Nucleus-UI/releases/latest/download/NucleusUI.lua"))()
 local leaderstats = plr.leaderstats
 local HttpService = game:GetService("HttpService")
 local CashUpgrades = {}
@@ -606,7 +606,8 @@ local Window = Airflow:CreateWindow({
                 Name = "Changelog",
                 Icon = "scroll-text",
                 Entries = {
-                    {Title = "v1.3", Tag = "Latest", Changes = {"Added World 3 Support", "Fixed Auto Buy Trails", "Added Auto Buy Auras", "Added Auto Finish Obby"}};
+                    {Title = "v1.4", Tag = "Latest", Changes = {"Fixed UI Library"}}; -- 30.11.2026
+                    {Title = "v1.3", Date = "Oct 20, 2026", Changes = {"Added World 3 Support", "Fixed Auto Buy Trails", "Added Auto Buy Auras", "Added Auto Finish Obby"}};
                     {Title = "v1.2", Date = "Oct 18, 2026", Changes = {"Added Auto Equip Best Pusher", "Added Auto Buy Trails", "Improved Functions and stability"}};
                     {Title = "v1.1", Date = "Oct 18, 2026", Changes = {"Themes", "Fixed Functions", "Added Equip Best", "Added Configs", "Made Faster some Functions"}};
                     {Title = "v1.0", Date = "Oct 17, 2026", Content = "Created the Script | Has world 2 Support"}

@@ -4,7 +4,7 @@ local plr = Players.LocalPlayer
 local char,hum,hrp
 local debug = false
 local env = getgenv()
-local Airflow = loadstring(game:HttpGet("https://raw.githubusercontent.com/PookiePepelsss/Airflow-UI/refs/heads/main/Source.luau"))()
+local Airflow = loadstring(game:HttpGet("https://github.com/hassanxzayn-lua/Nucleus-UI/releases/latest/download/NucleusUI.lua"))()
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Remotes = require(ReplicatedStorage:WaitForChild("Shared", 10).Remotes)
 local State = require(plr.PlayerScripts:FindFirstChild("Client", true).State)
@@ -186,10 +186,11 @@ local Window = Airflow:CreateWindow({
                 Name = "Changelog",
                 Icon = "scroll-text",
                 Entries = {
-                    {Title = "v1.3", Tag = "Latest", Changes = "Fixed Auto Rebirth", "Added Auto buy slots", "Fixed Hub Titles"};
-                    {Title = "v1.2", Date = "Nov 8th", Changes = "Added Auto Buy Guns"};
-                    {Title = "v1.1", Date = "Nov 4th", Changes = "Added Auto Shot", "Added Auto Rebirth"};
-                    {Title = "v1.0", Date = "Nov 2nd", Content = "Created The script with Simple Functions"}
+                    {Title = "v1.4", Tag = "Latest", Changes = "Fixed UI Library"};
+                    {Title = "v1.3", Date = "Nov 9th, 2026", Changes = "Fixed Auto Rebirth", "Added Auto buy slots", "Fixed Hub Titles"};
+                    {Title = "v1.2", Date = "Nov 8th, 2026", Changes = "Added Auto Buy Guns"};
+                    {Title = "v1.1", Date = "Nov 4th, 2026", Changes = "Added Auto Shot", "Added Auto Rebirth"};
+                    {Title = "v1.0", Date = "Nov 2nd, 2026", Content = "Created The script with Simple Functions"}
                 }
             }
         }
