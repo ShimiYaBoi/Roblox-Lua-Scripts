@@ -37,7 +37,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local plr = Players.LocalPlayer
 local char, hum, hrp
 local debug: boolean = false
-local Airflow = loadstring(game:HttpGet("https://raw.githubusercontent.com/PookiePepelsss/Airflow-UI/refs/heads/main/Source.luau"))()
+local Airflow = loadstring(game:HttpGet("https://github.com/hassanxzayn-lua/Nucleus-UI/releases/latest/download/NucleusUI.lua"))()
 local DebugUsers = {285226551}
 local PlayerBase
 local Remotes = ReplicatedStorage:FindFirstChild("Remotes", true)
@@ -140,6 +140,8 @@ function DebugPrint(msg: any, msgType: string?)
         end
     end
 end
+
+DebugPrint("Nucleus UI", Airflow.Version)
 
 for _, base in ipairs(ws.Map:FindFirstChild("Bases"):GetChildren()) do
     if base:GetAttribute("OwnerUserId") == GetUserId() then
@@ -543,7 +545,8 @@ local Window = Airflow:CreateWindow({
                 Name = "Changelog",
                 Icon = "scroll-text",
                 Entries = {
-                    {Title = "v1.3", Tag = "Latest", Changes = {"Rewrote Script Loading Functions | Better Execution and Loader check", "Added Auto Skill Tree Upgrades + Auto Boat Upgrades", "Added Megalodon and Bloop Auto Fights"}}, -- 20.11.26
+                    {Title = "v1.4", Tag = "Latest", Changes = {"Changed the UI Library, The old one just got deleted | Maybe I will make my own UI Lib In the future"}}, -- 30.11.26
+                    {Title = "v1.3", Date = "20th Nov, 2026", Changes = {"Rewrote Script Loading Functions | Better Execution and Loader check", "Added Auto Skill Tree Upgrades + Auto Boat Upgrades", "Added Megalodon and Bloop Auto Fights"}}, -- 20.11.26
                     {Title = "v1.2", Date = "18th Nov, 2026", Changes = {"Improved Auto Upgrade Function For Fisherman and Spear Gun", "Added More Auto Upgrades + Auto Claim Index"}},
                     {Title = "v1.1", Date = "14th Nov, 2026", Changes = {"Fixed Auto Collect Cash", "Added Auto Upgrades"}},
                     {Title = "v1.0", Date = "13th Nov, 2026", Content = "Created the Script, Planning To Update The Hub Later"}
